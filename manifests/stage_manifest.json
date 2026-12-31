@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "1.0.0",
+  "stageName": "filecoin_30k_filucan_clean_public_stage",
+  "ecosystem": "filecoin-propgf-rfp3",
+  "grantProgram": "Filecoin Public Goods Funding (ProPGF) R&D RFP 3",
+  "portalUrl": "https://app.filpgf.io/programs/1505/apply",
+  "repoUrl": "https://github.com/duongynhi000006-tech/filucan-mcp",
+  "pagesUrl": "https://filucan-mcp.pages.dev",
+  "pdfUrl": "https://filucan-mcp.pages.dev/FilUCAN_Filecoin_RFP3_1Page_Proposal.pdf",
+  "askUsdc": 30000,
+  "phase1OptionUsdc": 15000,
+  "license": "MIT",
+  "provenance": "deterministic_offline_unit_fixtures_and_crypto_vectors",
+  "trackedBaseFilesCount": 20,
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1073,
+      "sha256": "1150505e9ecf62e816472c1379fd1d5b8a0635b5c94c89760f1602ea5da86664"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4179,
+      "sha256": "7909426570b91200b9194827fd0645fff1df4fbcda595b83f37310433c739905"
+    },
+    {
+      "path": "bin/filucan-mcp.mjs",
+      "bytes": 4374,
+      "sha256": "e8d27a5ee72cfedd1eaee80454e23a933388e00e385bef3096dc69b8d37bacdf"
+    },
+    {
+      "path": "docs/FILECOIN_RFP3_PORTAL_APPLICATION.md",
+      "bytes": 12157,
+      "sha256": "c5181a5f56c7faa43b52b9e215e8ec4f826d9b68b82268c079bd1531375cd6a6"
+    },
+    {
+      "path": "docs/filpgf_1505_portal_payload.json",
+      "bytes": 8906,
+      "sha256": "8031246a838e247869e6cc01edfae76853a8ef97b25bc44df23d0422c5af35fa"
+    },
+    {
+      "path": "functions/health.js",
+      "bytes": 986,
+      "sha256": "a63eb0cc5e1416da839a5536fb0c57469ac65fe64f8670cae5f17832a547a84d"
+    },
+    {
+      "path": "functions/mcp.js",
+      "bytes": 8144,
+      "sha256": "96433e47ee5352b0ac2687cabd3684b51d5509ef44ba3ee9f3d3cc51701a4a4b"
+    },
+    {
+      "path": "lib/filucan_engine.mjs",
+      "bytes": 48498,
+      "sha256": "637d783815eabab6d46e3646797193487357df8009e37832b20239507b0d99be"
+    },
+    {
+      "path": "lib/ucan_interop_vectors.mjs",
+      "bytes": 18168,
+      "sha256": "e789e9b5f24ef70946675e78353afe31ccead7c14c00cd14eb4c7b69dfacf040"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1030,
+      "sha256": "f6d740c1a26ef6a1f6488e8b76fe83b41488c2b5c240fe812c7dbeb5d865eb8a"
+    },
+    {
+      "path": "public/.well-known/mcp/server-card.json",
+      "bytes": 803,
+      "sha256": "09d34f67203d670d4ab73a9e0f06c3f279abcb776c519ff2a9137f188381c8cb"
+    },
+    {
+      "path": "public/FilUCAN_Filecoin_RFP3_1Page_Proposal.pdf",
+      "bytes": 9116,
+      "sha256": "38b242f886c31c626ee0656e59bd1b6bd55f1431a42fe12d5dd5281a35e900dc"
+    },
+    {
+      "path": "public/_headers",
+      "bytes": 870,
+      "sha256": "9c9b7cd2a9f8b1882b2381f34bfb0f77cd38a8f8e571adec87c45db1617afb99"
+    },
+    {
+      "path": "public/index.html",
+      "bytes": 5423,
+      "sha256": "c07b6de54def0ccdd5c748eaffb61b963b1a17b77d3e584008a0e1204d5707d8"
+    },
+    {
+      "path": "scripts/build_proposal_pdf.mjs",
+      "bytes": 11279,
+      "sha256": "792e722f2ba4e6d6449e441d1f95fa9acedb6a4e9d59fe6320f2c712d901ef51"
+    },
+    {
+      "path": "scripts/verify_filucan_integrity.mjs",
+      "bytes": 6638,
+      "sha256": "1c1e284857bcfecfa320276a7d8c2acf146e2b6189ae2ac24487058d9895a90a"
+    },
+    {
+      "path": "specs/eip712_webauthn_varsig_receipt_spec.md",
+      "bytes": 4187,
+      "sha256": "72e66d00b3316edcb68507f28d981c8e1450ab45b78ea5dd26221c04a830006e"
+    },
+    {
+      "path": "specs/ucan_interop_test_vectors_v1.json",
+      "bytes": 10942,
+      "sha256": "a7fda4ff985f048c8de4d043f3f3422fbf0a7cd3a67761ba2c8c73745823a15a"
+    },
+    {
+      "path": "tests/filucan_cli_and_spec.test.mjs",
+      "bytes": 3299,
+      "sha256": "f8a9ce9eb7985a40a3eee829d0d29aa6a3b1ccd19821f151d98dac5ad1a11827"
+    },
+    {
+      "path": "tests/filucan_engine.test.mjs",
+      "bytes": 9239,
+      "sha256": "cfd932935a8745fc482dbc989127f6b11647006e23294cce7cf40efd0f9ae148"
+    }
+  ]
+}

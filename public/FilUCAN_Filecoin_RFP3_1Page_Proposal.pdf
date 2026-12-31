@@ -1,0 +1,149 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 8465 >>
+stream
+0.043 0.086 0.165 rg
+0 714 612 78 re f
+0.220 0.741 0.973 rg
+0 711 612 3 re f
+1 1 1 rg
+BT /F2 15 Tf 46 761 Td (FilUCAN-MCP v1.0.0: EIP-712 / WebAuthn Varsig & UCAN Receipt Suite) Tj ET
+0.78 0.88 0.98 rg
+BT /F1 9.2 Tf 46 744 Td (Filecoin Public Goods Funding \(ProPGF\) R&D RFP 3: Bridging UCAN to Mainstream Web3, On-Chain Execution & AI Agents) Tj ET
+0.55 0.85 0.98 rg
+BT /F1 8.5 Tf 46 727 Td (Applicant: Nguyen Quang Huy \(Solo, Vietnam\) | Ask: $30,000 USDC \(16w\) | Phase-1 Option: $15,000 USDC \(8w\) | MIT License) Tj ET
+0.06 0.20 0.38 rg
+BT /F2 10.2 Tf 46 694 Td (1. Problem Gap & Direct Alignment With Filecoin R&D RFP 3) Tj ET
+0.78 0.84 0.92 RG 0.6 w
+46 690 m 566 690 l S
+0.12 0.16 0.22 rg
+BT /F1 8.4 Tf 46 678 Td (AI agents paying for Filecoin Onchain Cloud storage and Filecoin Pay USDFC rails today rely on raw private) Tj ET
+BT /F1 8.4 Tf 46 667.2 Td (keys or unlimited ERC-20 approvals. UCAN provides attenuable, revocable, time-bound delegation, but) Tj ET
+BT /F1 8.4 Tf 46 656.4000000000001 Td (mainstream adoption is blocked by three concrete gaps named in RFP 3: \(1\) wallet readability via an) Tj ET
+BT /F1 8.4 Tf 46 645.6000000000001 Td (EIP-712 varsig codec, \(2\) an incomplete UCAN Receipt specification for end-to-end execution auditing, and) Tj ET
+BT /F1 8.4 Tf 46 634.8000000000002 Td (\(3\) cross-language implementation drift across JS, Rust, and Go libraries. FilUCAN-MCP closes all three) Tj ET
+BT /F1 8.4 Tf 46 624.0000000000002 Td (gaps with 100% off-chain verification and zero on-chain UCAN storage.) Tj ET
+0.06 0.20 0.38 rg
+BT /F2 10.2 Tf 46 604.2000000000003 Td (2. Working Prototype Already Shipped \(MIT, Zero-Dependency Web Standard\)) Tj ET
+0.78 0.84 0.92 RG 0.6 w
+46 600.2000000000003 m 566 600.2000000000003 l S
+0.12 0.16 0.22 rg
+BT /F1 8.2 Tf 52 588.2000000000003 Td (- Live Artifact & Repo: https://github.com/duongynhi000006-tech/filucan-mcp | Live MCP & Docs:) Tj ET
+BT /F1 8.2 Tf 52 577.8000000000003 Td (  https://filucan-mcp.pages.dev \(POST /mcp, GET /health, 5 JSON-RPC 2.0 tools, pure Web-Standard) Tj ET
+BT /F1 8.2 Tf 52 567.4000000000003 Td (  Cloudflare Pages Workers runtime with zero external npm dependencies\).) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 8.2 Tf 52 555.5000000000003 Td (- EIP-712 & WebAuthn Varsig Codec: Pure-JS Keccak-256 and SHA-256 with canonical unsigned LEB128) Tj ET
+BT /F1 8.2 Tf 52 545.1000000000004 Td (  multicodec varsig framing \(0x3401e7011b8503 for eip712-secp256k1 across FEVM chainId 314 / 314159;) Tj ET
+BT /F1 8.2 Tf 52 534.7000000000004 Td (  0x34018024128104 for webauthn-es256 enforcing UP+UV, rpIdHash, origin, and challenge CID binding\).) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 8.2 Tf 52 522.8000000000004 Td (- 10-Invariant UCAN Lattice & Receipt Engine: Deterministically verifies principal continuity, finite) Tj ET
+BT /F1 8.2 Tf 52 512.4000000000004 Td (  nbf/exp monotonicity, resource/action attenuation, USDFC spend ceilings, railId/payee bounds, nonces,) Tj ET
+BT /F1 8.2 Tf 52 502.00000000000045 Td (  revocations, and UCAN Receipts \(ran CID binding, issuer authority, exclusive ok/error union,) Tj ET
+BT /F1 8.2 Tf 52 491.6000000000005 Td (  cumulative spend cap\).) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 8.2 Tf 52 479.7000000000005 Td (- 18 Cross-Language Interop Vectors + 16 Static Rules: Machine-readable JSON test vectors) Tj ET
+BT /F1 8.2 Tf 52 469.3000000000005 Td (  \(TV-01..TV-18\) plus 16 static UCAN/varsig audit rules \(FU-01..FU-16\) with SARIF 2.1.0 output and) Tj ET
+BT /F1 8.2 Tf 52 458.90000000000055 Td (  comment-stripping immunity. Provenance: all current checks are deterministic offline unit fixtures) Tj ET
+BT /F1 8.2 Tf 52 448.50000000000057 Td (  and cryptographic test vectors, not live mainnet transactions.) Tj ET
+0.06 0.20 0.38 rg
+BT /F2 10.2 Tf 46 430.6000000000006 Td (3. Explicit Scope Boundaries & Cross-Language Delivery Plan) Tj ET
+0.78 0.84 0.92 RG 0.6 w
+46 426.6000000000006 m 566 426.6000000000006 l S
+0.12 0.16 0.22 rg
+BT /F1 8.2 Tf 52 414.6000000000006 Td (- In Scope \(RFP 3 Exact Match\): EIP-712 varsig codec & typed-data schemas; WebAuthn ES256 varsig) Tj ET
+BT /F1 8.2 Tf 52 404.2000000000006 Td (  support; finalised UCAN Receipt spec; >=40 cross-language JSON interop vectors validated against JS,) Tj ET
+BT /F1 8.2 Tf 52 393.80000000000064 Td (  Rust \(rs-ucan\), and Go \(go-ucan\) adapters; editorial PRs to UCAN core spec; off-chain Filecoin Pay) Tj ET
+BT /F1 8.2 Tf 52 383.40000000000066 Td (  USDFC AI-agent reference demo.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 8.2 Tf 52 371.5000000000007 Td (- Strictly Out of Scope: No production wallet or agent framework product; no new signature schemes) Tj ET
+BT /F1 8.2 Tf 52 361.1000000000007 Td (  beyond EIP-712 and WebAuthn; no on-chain Solidity UCAN verifier contracts and zero on-chain storage) Tj ET
+BT /F1 8.2 Tf 52 350.7000000000007 Td (  of delegations, invocations, or receipts.) Tj ET
+0.06 0.20 0.38 rg
+BT /F2 10.2 Tf 46 332.80000000000075 Td (4. Milestones & Vietnam-COL Itemized Budget \($30,000 USDC Full | $15,000 USDC Phase-1 Option\)) Tj ET
+0.78 0.84 0.92 RG 0.6 w
+46 328.80000000000075 m 566 328.80000000000075 l S
+0.92 0.95 0.99 rg
+46 313.80000000000075 520 14 re f
+0.06 0.20 0.38 rg
+BT /F2 8.0 Tf 50 317.80000000000075 Td (Milestone) Tj ET
+BT /F2 8.0 Tf 120 317.80000000000075 Td (Effort Rate) Tj ET
+BT /F2 8.0 Tf 204 317.80000000000075 Td (Amount) Tj ET
+BT /F2 8.0 Tf 274 317.80000000000075 Td (Verifiable Public Deliverables \(Invoice Upon Review\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F2 7.8 Tf 50 301.80000000000075 Td (M1 \(W1-W5\)) Tj ET
+BT /F1 7.8 Tf 120 301.80000000000075 Td (160h @ $62.50/h) Tj ET
+BT /F2 7.8 Tf 204 301.80000000000075 Td ($10,000 USDC) Tj ET
+BT /F1 7.8 Tf 274 301.80000000000075 Td (Final EIP-712 & WebAuthn varsig multicodec spec, typed-data) Tj ET
+BT /F1 7.8 Tf 274 292.30000000000075 Td (schemas, reference codec + CLI/MCP.) Tj ET
+0.86 0.90 0.95 RG 0.4 w
+46 286.80000000000075 m 566 286.80000000000075 l S
+0.12 0.16 0.22 rg
+BT /F2 7.8 Tf 50 278.80000000000075 Td (M2 \(W6-W11\)) Tj ET
+BT /F1 7.8 Tf 120 278.80000000000075 Td (160h @ $62.50/h) Tj ET
+BT /F2 7.8 Tf 204 278.80000000000075 Td ($10,000 USDC) Tj ET
+BT /F1 7.8 Tf 274 278.80000000000075 Td (Final UCAN Receipt spec + >=40 cross-language interop vectors) Tj ET
+BT /F1 7.8 Tf 274 269.30000000000075 Td (verified across JS, Rust & Go CI.) Tj ET
+0.86 0.90 0.95 RG 0.4 w
+46 263.80000000000075 m 566 263.80000000000075 l S
+0.12 0.16 0.22 rg
+BT /F2 7.8 Tf 50 255.80000000000075 Td (M3 \(W12-W16\)) Tj ET
+BT /F1 7.8 Tf 120 255.80000000000075 Td (160h @ $62.50/h) Tj ET
+BT /F2 7.8 Tf 204 255.80000000000075 Td ($10,000 USDC) Tj ET
+BT /F1 7.8 Tf 274 255.80000000000075 Td (End-to-end Filecoin Pay USDFC AI-agent demo flow, UCAN editorial) Tj ET
+BT /F1 7.8 Tf 274 246.30000000000075 Td (PRs, docs & v1.0.0 release.) Tj ET
+0.86 0.90 0.95 RG 0.4 w
+46 240.80000000000075 m 566 240.80000000000075 l S
+0.12 0.16 0.22 rg
+BT /F2 7.8 Tf 50 232.80000000000075 Td (Phase-1 Alt) Tj ET
+BT /F1 7.8 Tf 120 232.80000000000075 Td (240h @ $62.50/h) Tj ET
+BT /F2 7.8 Tf 204 232.80000000000075 Td ($15,000 USDC) Tj ET
+BT /F1 7.8 Tf 274 232.80000000000075 Td (Optional 8-week modular track: EIP-712/WebAuthn varsig + 24) Tj ET
+BT /F1 7.8 Tf 274 223.30000000000075 Td (JS/Rust/Go vectors + USDFC flow.) Tj ET
+0.86 0.90 0.95 RG 0.4 w
+46 217.80000000000075 m 566 217.80000000000075 l S
+0.06 0.20 0.38 rg
+BT /F2 10.2 Tf 46 199.80000000000075 Td (5. Filecoin Ecosystem Impact & Solo Execution Profile) Tj ET
+0.78 0.84 0.92 RG 0.6 w
+46 195.80000000000075 m 566 195.80000000000075 l S
+0.12 0.16 0.22 rg
+BT /F1 8.2 Tf 46 183.80000000000075 Td (Impacted Teams: Filecoin Onchain Cloud \(FOC\), Filecoin Pay / USDFC integrations, Synapse SDK developers,) Tj ET
+BT /F1 8.2 Tf 46 173.40000000000074 Td (Storacha/UCAN library maintainers \(JS, Rust, Go\), and autonomous agent builders needing bounded payment) Tj ET
+BT /F1 8.2 Tf 46 163.00000000000074 Td (permissions. Applicant: Nguyen Quang Huy \(Vietnam, 100% FTE solo commitment, $0 prior Protocol Labs /) Tj ET
+BT /F1 8.2 Tf 46 152.60000000000073 Td (Filecoin ProPGF funding, KYC & milestone-invoice ready\). Contact: duongynhi000005@gmail.com | GitHub:) Tj ET
+BT /F1 8.2 Tf 46 142.20000000000073 Td (@duongynhi000006-tech.) Tj ET
+0.78 0.84 0.92 RG 0.6 w
+46 38 m 566 38 l S
+0.38 0.45 0.55 rg
+BT /F1 7.6 Tf 46 26 Td (FilUCAN-MCP v1.0.0 | Filecoin ProPGF R&D RFP 3 Proposal | MIT Open Source | Pure-ASCII 1-Page Executive Brief) Tj ET
+BT /F1 7.6 Tf 522 26 Td (Page 1 / 1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+8912
+%%EOF

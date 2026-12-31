@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FilUCAN-MCP v1.0.0 | Filecoin ProPGF R&amp;D RFP 3</title>
+  <style>
+    :root { --bg: #0b1220; --card: #121c30; --border: #253657; --text: #e6eefb; --muted: #9eb0cf; --accent: #38bdf8; --ok: #34d399; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+    main { max-width: 920px; margin: 0 auto; padding: 36px 20px 56px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 24px; }
+    h1 { margin: 0 0 8px; font-size: 1.9rem; letter-spacing: -0.02em; }
+    .badge { display: inline-block; padding: 3px 10px; border-radius: 999px; background: #102a43; color: var(--accent); border: 1px solid var(--border); font-size: 0.82rem; font-weight: 600; margin-right: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 20px 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 18px; }
+    .card h2 { margin: 0 0 8px; font-size: 1.05rem; color: var(--accent); }
+    p, li { color: var(--muted); }
+    code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.86rem; background: #08101e; color: #dbeafe; border: 1px solid var(--border); border-radius: 6px; }
+    code { padding: 2px 6px; }
+    pre { padding: 14px; overflow-x: auto; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn { display: inline-block; padding: 9px 14px; border-radius: 8px; background: #163252; border: 1px solid var(--accent); color: #f0f9ff; font-weight: 600; font-size: 0.9rem; }
+    .note { border-left: 3px solid var(--ok); padding: 10px 14px; background: #0e2220; border-radius: 6px; margin-top: 18px; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <span class="badge">Filecoin ProPGF R&amp;D RFP 3</span>
+        <span class="badge">MIT License</span>
+        <span class="badge">Zero-Dependency Web Standard</span>
+      </div>
+      <h1>FilUCAN-MCP v1.0.0</h1>
+      <p>Deterministic <strong>EIP-712 &amp; WebAuthn varsig codec</strong>, <strong>UCAN capability-attenuation lattice verifier</strong>, <strong>UCAN Receipt specification engine</strong>, and <strong>Filecoin Pay USDFC AI-agent delegation auditor</strong>.</p>
+      <div class="links">
+        <a class="btn" href="/FilUCAN_Filecoin_RFP3_1Page_Proposal.pdf">1-Page Proposal PDF</a>
+        <a class="btn" href="/health">GET /health</a>
+        <a class="btn" href="/.well-known/mcp/server-card.json">MCP Server Card</a>
+        <a class="btn" href="https://github.com/duongynhi000006-tech/filucan-mcp">GitHub Repository</a>
+      </div>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h2>1. EIP-712 &amp; WebAuthn Varsig Codec</h2>
+        <p>Pure Web-Standard Keccak-256 and SHA-256 engine with canonical unsigned LEB128 multicodec varsig framing (<code>0x34 0x01 ...</code>) for <code>eip712-secp256k1</code> (FEVM chainId 314 / 314159) and <code>webauthn-es256</code> (UP+UV, rpIdHash, challenge binding).</p>
+      </div>
+      <div class="card">
+        <h2>2. 10-Invariant UCAN Lattice Verifier</h2>
+        <p>Enforces monotonic capability attenuation across multi-hop delegation chains: resource URI prefix containment, action hierarchy, finite <code>nbf</code>/<code>exp</code> windows, <code>maxUsdfc</code> / <code>railId</code> / payee caveats, nonces, and revocation CIDs.</p>
+      </div>
+      <div class="card">
+        <h2>3. UCAN Receipt &amp; Filecoin Pay Flow</h2>
+        <p>Verifies off-chain <code>UCAN Receipt</code> execution traces binding <code>ran</code> invocation CID, service issuer continuity, exclusive <code>ok</code>/<code>error</code> schema, and cumulative USDFC spend ceilings with zero on-chain UCAN storage.</p>
+      </div>
+      <div class="card">
+        <h2>4. 18 Interop Vectors + 16 Static Rules</h2>
+        <p>Exports 18 cross-language JSON vectors for JS, Rust (<code>rs-ucan</code>), and Go (<code>go-ucan</code>) plus 16 deterministic static audit rules (<code>FU-01..FU-16</code>) with SARIF 2.1.0 output and comment-stripping zero-FP checks.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Live Streamable HTTP MCP Endpoint (<code>POST /mcp</code>)</h2>
+      <p>JSON-RPC 2.0 tools: <code>analyze_ucan_spec</code>, <code>encode_eip712_varsig</code>, <code>verify_ucan_chain</code>, <code>export_interop_vectors</code>, <code>generate_sarif_report</code>.</p>
+      <pre>curl -sS -X POST https://filucan-mcp.pages.dev/mcp \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"verify_ucan_chain","arguments":{}}}'</pre>
+      <div class="note">
+        <strong>Provenance Note:</strong> All built-in benchmark vectors and Filecoin Pay USDFC execution traces are deterministic offline cryptographic unit fixtures for specification verification, not live mainnet settlement transactions or third-party security audits.
+      </div>
+    </section>
+  </main>
+</body>
+</html>

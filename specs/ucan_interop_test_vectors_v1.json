@@ -1,0 +1,345 @@
+{
+  "schemaVersion": "1.0.0",
+  "ecosystem": "filecoin-propgf-rfp3",
+  "provenance": "deterministic_offline_unit_fixtures_and_crypto_vectors",
+  "varsigProfiles": {
+    "eip712Secp256k1": {
+      "profile": "eip712-secp256k1",
+      "codes": [
+        52,
+        1,
+        231,
+        27,
+        389
+      ],
+      "hex": "0x3401e7011b8503",
+      "byteLength": 7
+    },
+    "webauthnEs256": {
+      "profile": "webauthn-es256",
+      "codes": [
+        52,
+        1,
+        4608,
+        18,
+        513
+      ],
+      "hex": "0x34018024128104",
+      "byteLength": 7
+    }
+  },
+  "referenceEnvelopes": {
+    "fevmMainnet314Delegation": {
+      "kind": "delegation",
+      "varsig": {
+        "profile": "eip712-secp256k1",
+        "codes": [
+          52,
+          1,
+          231,
+          27,
+          389
+        ],
+        "hex": "0x3401e7011b8503",
+        "byteLength": 7
+      },
+      "domain": {
+        "name": "FilUCAN-Pay",
+        "version": "1",
+        "chainId": 314,
+        "verifyingContract": "0x0000000000000000000000000000000000000314"
+      },
+      "domainTypeHash": "0x8b73c3c69bb8fe3d512ecc4cf759cc79239f7b179b0ffacaa9a75d522b39400f",
+      "domainSeparator": "0x67ea7b09e1695af11ae55092257068743dd33b07e36ea52fea1006a2f5924885",
+      "structType": "UCANDelegation(string iss,string aud,string resource,string ability,uint256 maxUsdfcMicro,uint256 railId,uint256 maxCalls,uint256 nbf,uint256 exp,string nonce)",
+      "structTypeHash": "0x89d06dca1371b219eddf2052aba920fdf509b73f133e3fec6d5da16cdc8daadb",
+      "structHash": "0x9c0c44eaaf39c65b28c02a41811cddc3e418c2b84ac99a03a89ab75b6a197133",
+      "signingDigest": "0x176f80d003af4e58e172e43238151a3e131e5b86c2716057da7512fc116112de",
+      "deterministicCid": "ucan-cid-v1:f76585ba64324bb22c55cff1a16a6ae41cf0dd15b80bf68562fc659531b09e3e",
+      "message": {
+        "iss": "did:pkh:eip155:314:0x1111111111111111111111111111111111111111",
+        "aud": "did:key:z6MkiFilAgentDemo00000000000000000000000000001",
+        "resource": "filecoin:pay:rail/42",
+        "ability": "filecoin/pay/spend",
+        "maxUsdfcMicro": 50000000,
+        "railId": 42,
+        "maxCalls": 10,
+        "nbf": 1798761600,
+        "exp": 1799366400,
+        "nonce": "filucan-nonce-20270101-a1b2c3"
+      }
+    },
+    "fevmCalibnet314159Delegation": {
+      "kind": "delegation",
+      "varsig": {
+        "profile": "eip712-secp256k1",
+        "codes": [
+          52,
+          1,
+          231,
+          27,
+          389
+        ],
+        "hex": "0x3401e7011b8503",
+        "byteLength": 7
+      },
+      "domain": {
+        "name": "FilUCAN-Pay",
+        "version": "1",
+        "chainId": 314159,
+        "verifyingContract": "0x0000000000000000000000000000000000000314"
+      },
+      "domainTypeHash": "0x8b73c3c69bb8fe3d512ecc4cf759cc79239f7b179b0ffacaa9a75d522b39400f",
+      "domainSeparator": "0x411977fd9c054ab6735123a7ed6c45cfde7538f28d75b4bb2026b811499e2784",
+      "structType": "UCANDelegation(string iss,string aud,string resource,string ability,uint256 maxUsdfcMicro,uint256 railId,uint256 maxCalls,uint256 nbf,uint256 exp,string nonce)",
+      "structTypeHash": "0x89d06dca1371b219eddf2052aba920fdf509b73f133e3fec6d5da16cdc8daadb",
+      "structHash": "0x9c0c44eaaf39c65b28c02a41811cddc3e418c2b84ac99a03a89ab75b6a197133",
+      "signingDigest": "0x16e84ed45f762810b5f3c6984388be66eaf504124be272dba09d668fee64856d",
+      "deterministicCid": "ucan-cid-v1:ad1d9f450763462a835ab565e44a3c23a5bcf6392979c5ef5913f7c855c74745",
+      "message": {
+        "iss": "did:pkh:eip155:314:0x1111111111111111111111111111111111111111",
+        "aud": "did:key:z6MkiFilAgentDemo00000000000000000000000000001",
+        "resource": "filecoin:pay:rail/42",
+        "ability": "filecoin/pay/spend",
+        "maxUsdfcMicro": 50000000,
+        "railId": 42,
+        "maxCalls": 10,
+        "nbf": 1798761600,
+        "exp": 1799366400,
+        "nonce": "filucan-nonce-20270101-a1b2c3"
+      }
+    }
+  },
+  "filecoinPayUsdfcReferenceFlow": {
+    "delegations": [
+      {
+        "iss": "did:pkh:eip155:314:0x1111111111111111111111111111111111111111",
+        "aud": "did:key:z6MkiOrchestrator0000000000000000000000000001",
+        "cap": {
+          "with": "filecoin:pay:rail/*",
+          "can": "filecoin/pay/*",
+          "nb": {
+            "maxUsdfc": 50,
+            "maxCalls": 10,
+            "chainId": 314,
+            "allowedPayees": [
+              "0x2222222222222222222222222222222222222222",
+              "0x3333333333333333333333333333333333333333"
+            ]
+          }
+        },
+        "nbf": 1798761600,
+        "exp": 1799366400,
+        "nonce": "filucan-root-20270101-9a8b7c",
+        "varsigHex": "0x3401e7011b8503"
+      },
+      {
+        "iss": "did:key:z6MkiOrchestrator0000000000000000000000000001",
+        "aud": "did:key:z6MkiStorageAgent0000000000000000000000000002",
+        "cap": {
+          "with": "filecoin:pay:rail/42",
+          "can": "filecoin/pay/spend",
+          "nb": {
+            "maxUsdfc": 25,
+            "maxCalls": 4,
+            "railId": 42,
+            "chainId": 314,
+            "allowedPayees": [
+              "0x2222222222222222222222222222222222222222"
+            ]
+          }
+        },
+        "nbf": 1798761660,
+        "exp": 1799107200,
+        "nonce": "filucan-sub-20270101-4d5e6f",
+        "varsigHex": "0x3401e7011b8503"
+      }
+    ],
+    "invocation": {
+      "iss": "did:key:z6MkiStorageAgent0000000000000000000000000002",
+      "aud": "did:web:pay.filecoin.cloud",
+      "with": "filecoin:pay:rail/42",
+      "can": "filecoin/pay/spend",
+      "args": {
+        "amountUsdfc": 12.5,
+        "railId": 42,
+        "chainId": 314,
+        "payee": "0x2222222222222222222222222222222222222222",
+        "memo": "warm-storage-epoch-2027-01"
+      },
+      "nbf": 1798762000,
+      "exp": 1798848400,
+      "nonce": "filucan-inv-20270101-1c2d3e",
+      "varsigHex": "0x3401e7011b8503"
+    },
+    "receipt": {
+      "ran": "ucan-cid-v1:5dd18a81d47085baa4f68eba1589ae9f3aa6cce549bfecca49a121ab42ada440",
+      "iss": "did:web:pay.filecoin.cloud",
+      "ts": 1798765205,
+      "varsigHex": "0x3401e7011b8503",
+      "out": {
+        "ok": {
+          "railId": 42,
+          "settledUsdfc": 12.5,
+          "settlementRef": "offchain-filecoin-pay-unit-fixture-001"
+        }
+      }
+    },
+    "expectedInvocationCid": "ucan-cid-v1:5dd18a81d47085baa4f68eba1589ae9f3aa6cce549bfecca49a121ab42ada440",
+    "expectedReceiptCid": "ucan-cid-v1:10b43734d28b73b5ac7d59a329c0edc3d60293cfd16d233f538b3e523f682e0d"
+  },
+  "summary": {
+    "allPassed": true,
+    "interopVectorsPassed": 18,
+    "interopVectorsTotal": 18,
+    "staticFixturesPassed": 12,
+    "staticFixturesTotal": 12,
+    "commentFalsePositives": 0
+  },
+  "vectors": [
+    {
+      "id": "TV-01",
+      "category": "eip712_varsig",
+      "description": "Valid EIP-712 secp256k1 varsig LEB128 multicodec roundtrip",
+      "expectedValid": true,
+      "actualValid": true,
+      "passed": true
+    },
+    {
+      "id": "TV-02",
+      "category": "eip712_varsig",
+      "description": "Cross-chain domain separation: FEVM mainnet 314 digest differs from calibnet 314159",
+      "expectedValid": true,
+      "actualValid": true,
+      "passed": true
+    },
+    {
+      "id": "TV-03",
+      "category": "eip712_varsig",
+      "description": "Malformed varsig prefix (0x35 instead of 0x34) rejected",
+      "expectedValid": false,
+      "actualValid": false,
+      "passed": true
+    },
+    {
+      "id": "TV-04",
+      "category": "eip712_varsig",
+      "description": "Non-minimal overlong LEB128 varint rejected",
+      "expectedValid": false,
+      "actualValid": false,
+      "passed": true
+    },
+    {
+      "id": "TV-05",
+      "category": "webauthn_varsig",
+      "description": "Valid WebAuthn ES256 varsig assertion (UP+UV, rpIdHash, origin, challenge)",
+      "expectedValid": true,
+      "actualValid": true,
+      "passed": true
+    },
+    {
+      "id": "TV-06",
+      "category": "webauthn_varsig",
+      "description": "WebAuthn assertion missing UV flag (0x01 only) rejected",
+      "expectedValid": false,
+      "actualValid": false,
+      "passed": true
+    },
+    {
+      "id": "TV-07",
+      "category": "webauthn_varsig",
+      "description": "WebAuthn assertion with mismatched rpIdHash rejected",
+      "expectedValid": false,
+      "actualValid": false,
+      "passed": true
+    },
+    {
+      "id": "TV-08",
+      "category": "webauthn_varsig",
+      "description": "WebAuthn assertion with unbound challenge rejected",
+      "expectedValid": false,
+      "actualValid": false,
+      "passed": true
+    },
+    {
+      "id": "TV-09",
+      "category": "ucan_chain",
+      "description": "Valid 2-hop attenuated Filecoin Pay USDFC AI-agent chain",
+      "expectedValid": true,
+      "actualValid": true,
+      "passed": true
+    },
+    {
+      "id": "TV-10",
+      "category": "ucan_chain",
+      "description": "Capability ability escalation (filecoin/pay/spend -> *) rejected",
+      "expectedValid": false,
+      "actualValid": false,
+      "passed": true
+    },
+    {
+      "id": "TV-11",
+      "category": "ucan_chain",
+      "description": "USDFC caveat budget escalation (75 > 50 USDFC) rejected",
+      "expectedValid": false,
+      "actualValid": false,
+      "passed": true
+    },
+    {
+      "id": "TV-12",
+      "category": "ucan_chain",
+      "description": "Expiration escalation past parent exp rejected",
+      "expectedValid": false,
+      "actualValid": false,
+      "passed": true
+    },
+    {
+      "id": "TV-13",
+      "category": "ucan_chain",
+      "description": "Broken principal continuity (parent.aud !== child.iss) rejected",
+      "expectedValid": false,
+      "actualValid": false,
+      "passed": true
+    },
+    {
+      "id": "TV-14",
+      "category": "ucan_chain",
+      "description": "Revoked root delegation CID rejected immediately",
+      "expectedValid": false,
+      "actualValid": false,
+      "passed": true
+    },
+    {
+      "id": "TV-15",
+      "category": "ucan_receipt",
+      "description": "Valid Filecoin Pay USDFC UCAN Receipt bound to invocation CID",
+      "expectedValid": true,
+      "actualValid": true,
+      "passed": true
+    },
+    {
+      "id": "TV-16",
+      "category": "ucan_receipt",
+      "description": "Cumulative USDFC spend exceeding delegated cap (20 + 12.5 > 25) rejected",
+      "expectedValid": false,
+      "actualValid": false,
+      "passed": true
+    },
+    {
+      "id": "TV-17",
+      "category": "ucan_receipt",
+      "description": "UCAN Receipt with mismatched ran invocation CID rejected",
+      "expectedValid": false,
+      "actualValid": false,
+      "passed": true
+    },
+    {
+      "id": "TV-18",
+      "category": "ucan_receipt",
+      "description": "UCAN Receipt issued by unauthorized principal (iss !== invocation.aud) rejected",
+      "expectedValid": false,
+      "actualValid": false,
+      "passed": true
+    }
+  ]
+}

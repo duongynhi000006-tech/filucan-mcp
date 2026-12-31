@@ -1,0 +1,62 @@
+{
+  "schemaSource": "https://gapapi.karmahq.xyz/v2/funding-program-configs/1505",
+  "portalUrl": "https://app.filpgf.io/programs/1505/apply",
+  "programId": "1505",
+  "programName": "Filecoin ProPGF R&D Funding",
+  "rfpBriefUrl": "https://www.filpgf.io/rnd/#rfp-3",
+  "verifiedAtVn": "2027-01-01 00:38 giờ VN",
+  "fields": {
+    "field_1791952167420": "FilUCAN-MCP: EIP-712 & WebAuthn Varsig Codec, UCAN Receipt Spec & Interop Suite",
+    "field_1792978725271_gu9o2vi": "https://github.com/duongynhi000006-tech/filucan-mcp",
+    "field_1791952306569": "https://filucan-mcp.pages.dev",
+    "field_1794992165408_ufueogp": "Nguyen Quang Huy - Independent Protocol & Cryptographic Tooling Engineer",
+    "field_1794992165408_oj08a4r": "GitHub: @duongynhi000006-tech (Email preferred: duongynhi000005@gmail.com)",
+    "field_1791952379001": "duongynhi000005@gmail.com",
+    "field_1794992165408_8k4cbgt": [
+      "RFP 3: Bridging UCAN to Mainstream Web3, On-Chain Execution and AI Agents"
+    ],
+    "field_1791952836954": "Fully Open Source",
+    "field_1794992165408_0nc96te": "100% MIT-licensed open-source specification, pure Web-Standard reference codec/verifier, CLI, MCP server, and cross-language JSON interop vectors at https://github.com/duongynhi000006-tech/filucan-mcp.",
+    "field_1794991548981_rbk7pko": "FilUCAN-MCP closes the three RFP 3 bottlenecks blocking mainstream UCAN adoption for EVM wallets, passkeys, and Filecoin Pay AI agents: (1) human-readable EIP-712 typed-data signing and WebAuthn ES256 support under canonical LEB128 multicodec varsig headers; (2) a finalised UCAN Receipt specification binding every invocation CID to an auditable off-chain execution outcome and cumulative USDFC spend accounting; and (3) a shared cross-language JSON interop test-vector suite (>=40 positive, negative, attenuation, expiry, revocation, replay, and EIP-712/WebAuthn edge vectors) validated across JS, Rust, and Go libraries. By week 16, Filecoin Onchain Cloud, Filecoin Pay (USDFC), and AI-agent developers receive finalised specs, CI-verified JS/Rust/Go interop vectors, editorial PRs to the core UCAN spec, and an end-to-end off-chain AI-agent Filecoin Pay USDFC delegation-to-receipt demo. A zero-dependency v1.0.0 prototype is already live at https://filucan-mcp.pages.dev (1-page PDF at /FilUCAN_Filecoin_RFP3_1Page_Proposal.pdf; MIT code at https://github.com/duongynhi000006-tech/filucan-mcp). All current checks are deterministic offline cryptographic unit fixtures, not live mainnet transactions.",
+    "field_1794992165409_w32znxi": "Our approach prioritizes specification determinism, strict off-chain verification boundaries, and zero-drift cross-language testing from day one. First, instead of coupling UCAN framing to a heavy framework or non-portable crypto wrapper, we built a pure Web-Standard reference engine (zero external npm dependencies, pure Keccak-256 and SHA-256, canonical minimal unsigned LEB128 multicodec varsig encoding/decoding). Every EIP-712 delegation and invocation compiles to explicit EIP712Domain(name, version, chainId, verifyingContract) plus readable struct fields (resource, ability, maxUsdfcMicro, railId, maxCalls, nbf, exp, nonce), so MetaMask and hardware wallets render human-auditable spending limits before signing. For passkeys, our WebAuthn ES256 varsig profile enforces authenticatorData length (>=37 bytes), rpIdHash equality, UP and UV flags (0x05), allowed origin matching, and clientDataJSON.challenge binding to base64url(sha256(digest)). Second, we model capability attenuation as a formal 10-invariant lattice verifier rather than ad-hoc string checks: principal continuity (parent.aud === child.iss), finite temporal monotonicity (child.nbf >= parent.nbf, child.exp <= parent.exp), resource URI prefix containment, slash-delimited action narrowing (filecoin/pay/spend <= filecoin/pay/*), monotonic USDFC/call/payee caveats, nonce replay rejection, and signed revocation CID checks. The UCAN Receipt verifier closes the execution loop by verifying receipt.ran === invocationCid, receipt.iss === invocation.aud, exclusive ok/error results, and cumulative USDFC spend against delegated caps. Third, earlier multi-language UCAN efforts drifted because JS, Rust, and Go implementations encoded edge cases differently (non-minimal LEB128 varints, missing chainId, lenient UV flags, inconsistent caveat inheritance). We prevent drift by making the canonical JSON interop test-vector suite the single source of truth, starting with 18 live vectors in our v1.0.0 prototype and expanding to >=40 vectors run automatically against JS, Rust, and Go adapters in CI. We strictly honor RFP 3 out-of-scope rules: no production wallet or agent framework product, no signature schemes beyond EIP-712 and WebAuthn, and zero on-chain Solidity UCAN verifier contracts or on-chain UCAN storage.",
+    "field_1794991548981_xusaf89": "30000",
+    "field_1794991548981_52fpdz4": [
+      {
+        "title": "M1: EIP-712 & WebAuthn Varsig Codec Spec + Reference Verifier (Weeks 1-5)",
+        "funding": "10000",
+        "effortHours": 160,
+        "hourlyRateUsd": 62.5,
+        "description": "Finalise EIP-712 (0x3401e7011b8503) and WebAuthn ES256 (0x34018024128104) varsig multicodec specs, canonical UCANDelegation/UCANInvocation typed-data schemas for FEVM mainnet (314) & calibnet (314159), pure Web-Standard reference encoder/verifier, and static CI auditor (FU-01..FU-16 + SARIF 2.1.0). Verified by public MIT tag v1.1.0 and 100% passing EIP-712 digest parity tests."
+      },
+      {
+        "title": "M2: Finalised UCAN Receipt Spec + >=40 JS/Rust/Go Interop Vectors (Weeks 6-11)",
+        "funding": "10000",
+        "effortHours": 160,
+        "hourlyRateUsd": 62.5,
+        "description": "Finalise UCAN Receipt spec (ran CID binding, issuer continuity, exclusive ok/error union, cumulative USDFC spend accounting, revocation & replay checks) and publish >=40 canonical JSON interop test vectors validated via automated CI adapter harnesses for JS, Rust (rs-ucan), and Go (go-ucan). Verified by public tag v1.2.0 and green 40/40 cross-language CI parity logs."
+      },
+      {
+        "title": "M3: Filecoin Pay USDFC AI-Agent Flow, Core Spec PRs & v1.0 Release (Weeks 12-16)",
+        "funding": "10000",
+        "effortHours": 160,
+        "hourlyRateUsd": 62.5,
+        "description": "Deliver end-to-end off-chain AI-agent Filecoin Pay USDFC reference flow (7-day bounded USDFC delegation -> agent invocation -> off-chain chain verification -> signed UCAN Receipt with cumulative budget ledger), editorial/technical refinement PRs to core UCAN specs, FOC/Synapse SDK integration docs, and v1.3.0 / spec v1.0 release."
+      }
+    ],
+    "field_1794992007364_06c9i7q": "Nguyen Quang Huy — Solo Protocol & Cryptographic Tooling Engineer (100% FTE for 16 weeks, Vietnam). Shipped live v1.0.0 FilUCAN-MCP prototype (pure Web-Standard Keccak-256/SHA-256, LEB128 varsig codec, 10-invariant UCAN lattice verifier, UCAN Receipt engine, 18 interop vectors, 16 static audit rules + SARIF 2.1.0): https://github.com/duongynhi000006-tech/filucan-mcp and https://filucan-mcp.pages.dev. Full public OSS verification tooling portfolio: https://github.com/duongynhi000006-tech. Ready for KYC verification and per-milestone USDC invoicing.",
+    "field_1794992007364_8b5zl74": "No prior funding received from Protocol Labs or Filecoin ProPGF (any batch, Pods, or RetroPGF).",
+    "field_1794992007364_79wt91h": "Filecoin Onchain Cloud (FOC) and Filecoin Pay (USDFC) developers gain safe, wallet-readable EIP-712 and WebAuthn passkey delegation so AI agents can pay storage rails under strict spend/time bounds without holding private keys. UCAN maintainers (Storacha, JS, Rust rs-ucan, Go go-ucan) receive a single >=40-vector cross-language test suite and finalised UCAN Receipt spec eliminating encoding drift. AI-agent and Synapse SDK builders can run filucan-mcp locally or in CI (SARIF 2.1.0) to audit delegation policies and verify off-chain execution receipts.",
+    "field_1794992165409_45xxflv": [
+      "Paid onchain deals ",
+      "Flagship client adoption",
+      "Network security and resilience"
+    ],
+    "field_1794992165409_a7f80e0": "1-Page Executive Proposal PDF: https://filucan-mcp.pages.dev/FilUCAN_Filecoin_RFP3_1Page_Proposal.pdf. Modular Phase-1 Option: If the committee prefers a staged pilot before committing $30,000 USDC, we also offer an 8-week $15,000 USDC Phase-1 option (240h @ $62.50/h across two $7,500 milestones) delivering the EIP-712/WebAuthn varsig codec spec, 24 JS/Rust/Go interop vectors, and the off-chain Filecoin Pay USDFC AI-agent reference flow. Provenance note: all test vectors currently in v1.0.0 are deterministic offline unit fixtures, not live mainnet transactions."
+  },
+  "phase1Option": {
+    "totalUsdc": 15000,
+    "durationWeeks": 8,
+    "effortHours": 240,
+    "hourlyRateUsd": 62.5
+  }
+}

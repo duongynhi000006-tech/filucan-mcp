@@ -1,0 +1,21 @@
+{
+  "name": "filucan-mcp",
+  "version": "1.0.0",
+  "description": "Deterministic EIP-712 & WebAuthn varsig codec, UCAN capability-attenuation lattice verifier, UCAN Receipt spec engine, and Filecoin Pay USDFC AI-agent delegation auditor (Filecoin ProPGF R&D RFP 3).",
+  "ecosystem": "filecoin-propgf-rfp3",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://filucan-mcp.pages.dev/mcp",
+    "health": "https://filucan-mcp.pages.dev/health"
+  },
+  "repository": "https://github.com/duongynhi000006-tech/filucan-mcp",
+  "license": "MIT",
+  "proposalPdf": "https://filucan-mcp.pages.dev/FilUCAN_Filecoin_RFP3_1Page_Proposal.pdf",
+  "tools": [
+    "analyze_ucan_spec",
+    "encode_eip712_varsig",
+    "verify_ucan_chain",
+    "export_interop_vectors",
+    "generate_sarif_report"
+  ]
+}
